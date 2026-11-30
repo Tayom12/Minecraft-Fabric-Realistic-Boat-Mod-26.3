@@ -1,0 +1,7 @@
+package com.speedboat.client;
+
+import net.minecraft.client.renderer.entity.state.EntityRenderState;
+
+public class SpeedBoatRenderState extends EntityRenderState {
+	public float heading;
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "speedboat",
+  "version": "${version}",
+  "name": "Speed Boat",
+  "description": "Adds a modern 4-seat speed boat with neon trim.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.speedboat.SpeedBoatMod"],
+    "client": ["com.speedboat.client.SpeedBoatClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
